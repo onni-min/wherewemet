@@ -1,6 +1,6 @@
 # Setup before implementation starts
 
-**v1 needs no servers, no UpCloud, no domain and no DNS.** The app is local-first (ADR-0002). The only outside services are GitHub, LinkedIn's developer portal, Expo, and (only for the share-sheet feature) an Apple Developer account. Everything below is account setup on those, plus your laptop and phone.
+**v1 needs no servers, no UpCloud, no domain and no DNS.** The app is local-first (ADR-0002). The only outside services are GitHub, LinkedIn's developer portal and Expo. No Apple Developer membership until App Store release (v2). Everything below is account setup on those, plus your laptop and phone.
 
 Do the steps in the order of the sections. Section 1 has waiting time built in, so start it first.
 
