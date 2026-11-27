@@ -6,6 +6,7 @@
 **Phase:** 0 — spec written, awaiting Onni's review. **No code yet.**
 
 ## Needs Onni
+- [ ] Work through [`docs/SETUP.md`](../SETUP.md): LinkedIn DMA app + export (start first, LinkedIn is slow), repo owner + push, Expo Go, app identifier.
 - [ ] Review `SPEC.md` §0 decisions D1–D11; accept or change them (and set the ADRs to `accepted`).
 - [ ] Answer Q1 (main test phone) and Q2 (min spec conventions) in SPEC §0.
 - [ ] Create the GitHub repo `onni-min/wherewemet` (private) and push this repo (see README "Push this repo").

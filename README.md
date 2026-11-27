@@ -8,10 +8,13 @@ Local-first phone app (Expo / React Native). Not affiliated with LinkedIn.
 - **How agents work here:** [`CLAUDE.md`](CLAUDE.md) → [`docs/memory/PROTOCOL.md`](docs/memory/PROTOCOL.md)
 - **Where things stand:** [`docs/memory/STATUS.md`](docs/memory/STATUS.md) and `scripts/tasks.sh`
 - **Decisions:** [`docs/decisions/`](docs/decisions/)
+- **Accounts & setup before starting (Onni):** [`docs/SETUP.md`](docs/SETUP.md). No servers or domain needed for v1.
 
 ## Push this repo (one-time, Onni)
 ```bash
-# on github.com: create a private repo onni-min/wherewemet with no README
+# on github.com, logged in as onni-min: create a private repo wherewemet with no README
+# use the onni-min key (same recipe as ~/sixbegone; see docs/SETUP.md §2)
+git config core.sshCommand "ssh -F /dev/null -i $HOME/.ssh/id_ed25519 -o IdentitiesOnly=yes"
 git remote add origin git@github.com:onni-min/wherewemet.git
 git push -u origin main
 ```
