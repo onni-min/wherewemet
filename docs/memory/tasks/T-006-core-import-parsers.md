@@ -1,0 +1,42 @@
+---
+id: T-006
+title: Core: CSV and DMA connection parsers
+status: ready
+lane: a
+depends_on: [T-001, T-004]
+needs_human: false
+blocked_on: ""
+spec: "§4.4.5, §4.5"
+owner: ""
+claimed_at: ""
+branch: ""
+done_at: ""
+merged_commit: ""
+---
+# T-006 · Core: CSV and DMA connection parsers
+
+## Goal
+Turn LinkedIn exports into normalized `ImportedConnectionInput[]`.
+
+## Spec
+§4.4.5, §4.5
+
+## Likely files
+src/core/import/**
+
+## Acceptance criteria
+- [ ] `src/core/import/types.ts`: `ImportedConnectionInput { source, dedupeKey, slug?, firstName, lastName, company?, position?, connectedOn? }`
+- [ ] `src/core/import/csv.ts`: `parseConnectionsCsv(text)` → `{ rows, skipped }`; skips the preamble; header mapping by name; ignores email; handles BOM, quotes, embedded commas/newlines (papaparse)
+- [ ] `src/core/import/dma.ts`: `parseDmaConnections(json)` → rows; case-insensitive key mapping; tolerant of unknown keys and missing fields
+- [ ] `dedupeKey` = slug if a URL is present (via T-003's parser if merged, otherwise a local `normalizeSlug` copy, deduplicated later), else `name:` + normalized first|last|connectedOn
+- [ ] Tests on the fixtures in `fixtures/` if present, otherwise on hand-written samples matching §4.1, including day-first and month-first files
+- [ ] `npm run verify` green; task file, STATUS and session log updated (PROTOCOL §5)
+
+## Implementation notes
+`papaparse` is pure JS; add it with `npx expo install papaparse` and `@types/papaparse` as a dev dependency.
+
+## Progress
+Next step: Claim this task and read the spec sections above.
+
+## Notes
+<!-- assumptions, half-done things, links to logs -->
