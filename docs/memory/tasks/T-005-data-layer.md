@@ -1,15 +1,15 @@
 ---
 id: T-005
 title: Data: DB adapter, migrations, repositories
-status: ready
+status: in_progress
 lane: a
 depends_on: [T-001, T-004]
 needs_human: false
 blocked_on: ""
 spec: "§5.3, §5.4, §3.3-d, §3.2-c"
-owner: ""
-claimed_at: ""
-branch: ""
+owner: claude-a
+claimed_at: "2026-11-29T12:29:48Z"
+branch: t/T-005-data-layer
 done_at: ""
 merged_commit: ""
 ---
