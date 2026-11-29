@@ -11,3 +11,5 @@ Append-only. One bullet per trap: **what bites**, then **what to do**. Add yours
 - (2026-11-29, T-001) `react-dom` and `react-native-web` must stay in dependencies even though we don't ship web: expo-router's web parts peer-depend on them and `npm install` fails with ERESOLVE without them. Pin `react-dom` to the same version as `react`.
 - (2026-11-29, T-001) Never put `*.test.tsx` (or any non-route file) under `app/`. expo-router turns every file there into a route. Component tests go in `src/ui`.
 - (2026-11-29, T-001) `@testing-library/react-native` v14: `render()` is async. Write `await render(...)`.
+- (2026-11-29, T-003) React Native's global `URL` is **not** WHATWG: it's a regex polyfill that never throws, keeps host case and parses `https://evil.io\@linkedin.com/` differently from Node. Don't use `new URL()` for security decisions in `src/core`; use `src/core/linkedin/strictUrl.ts` (`splitHttpUrl`).
+- (2026-11-29, T-003) To check that a regex compiles under Hermes, run `node_modules/hermes-compiler/hermesc/linux64-bin/hermesc -emit-binary -out x.hbc file.js`. There is no Hermes VM in node_modules, so runtime behaviour can't be tested locally.
