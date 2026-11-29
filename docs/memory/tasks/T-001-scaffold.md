@@ -1,7 +1,7 @@
 ---
 id: T-001
 title: Scaffold Expo app, tooling and CI
-status: in_progress
+status: done
 lane: any
 depends_on: []
 needs_human: false
@@ -10,8 +10,8 @@ spec: "§5.1, §5.2, §5.5, §5.7, §9.1"
 owner: claude-a
 claimed_at: "2026-11-29T12:13:21Z"
 branch: t/T-001-scaffold
-done_at: ""
-merged_commit: ""
+done_at: "2026-11-29T12:20:10Z"
+merged_commit: a58f685
 ---
 # T-001 · Scaffold Expo app, tooling and CI
 

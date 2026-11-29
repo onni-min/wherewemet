@@ -3,7 +3,7 @@
 > Snapshot of the project. Update at every handoff (PROTOCOL §5). Keep it short; details belong in task files and logs.
 
 **Last updated:** 2026-11-29 by claude-a
-**Phase:** 1 — implementation starting (T-001 next). Repo pushed to `onni-min/wherewemet` (private).
+**Phase:** 1 — scaffold done (T-001); feature tasks next. Repo pushed to `onni-min/wherewemet` (private).
 
 ## Needs Onni
 - [ ] Choose the app identifier (reverse-DNS, e.g. `fi.onni.wherewemet`) before T-021's first build. Until then `ios.bundleIdentifier` and `android.package` stay out of `app.json` (Expo Go doesn't need them). If T-021 comes up first, the agent stops at that step and does not invent one.
@@ -15,6 +15,7 @@
 _(none)_
 
 ## Done
+- **T-001** scaffold (a58f685): Expo SDK 58, RN 0.88.1, Node 22. `npm run verify` / `npm run smoke` work. Run it: `npm install && npx expo start`, scan with Expo Go.
 - Repo created and pushed (`onni-min/wherewemet`, private).
 - `docs/SETUP.md`: account and tooling setup. v1 needs no servers, no domain and no Apple Developer membership. The share sheet (T-021) is tested on Android with an APK only. Don't add infrastructure the spec doesn't ask for.
 
