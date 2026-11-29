@@ -7,6 +7,7 @@ module.exports = {
   collectCoverageFrom: ['src/core/**/*.ts', '!src/core/**/*.test.ts', '!src/core/**/__tests__/**'],
   coverageThreshold: {
     './src/core/': { lines: 90 },
+    './src/core/linkedin/': { lines: 95 },
   },
   coverageReporters: ['text-summary'],
   projects: [
