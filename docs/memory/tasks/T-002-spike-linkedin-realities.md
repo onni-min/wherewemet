@@ -5,7 +5,7 @@ status: blocked
 lane: any
 depends_on: []
 needs_human: true
-blocked_on: "Onni performs the steps in Notes (SPEC §9.2)"
+blocked_on: "Waiting on LinkedIn: DMA snapshot 404 (first call 2026-11-29) and Connections export requested 2026-11-29. QR decode and link test not done yet."
 spec: "§4.1, §4.3, §9.2"
 owner: ""
 claimed_at: ""
@@ -47,4 +47,4 @@ The agent's part: anonymize, commit the fixtures, write ADR-0007, adjust the SPE
 Next step: Claim this task and read the spec sections above.
 
 ## Notes
-<!-- assumptions, half-done things, links to logs -->
+- 2026-11-29 (Onni, recorded by claude-a): DMA personal app and token created. First CONNECTIONS snapshot call returned `404 No data found` (normal for up to 2 days, SPEC §4.4.4); Onni will retry. Connections.csv export requested, waiting for LinkedIn's email. QR decode and link-opening test not done yet. Onni runs this spike; agents don't claim it. The token is never pasted into a session.

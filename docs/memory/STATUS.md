@@ -2,26 +2,33 @@
 
 > Snapshot of the project. Update at every handoff (PROTOCOL §5). Keep it short; details belong in task files and logs.
 
-**Last updated:** 2026-11-27 by claude (spec author)
-**Phase:** 0 — spec written, awaiting Onni's review. **No code yet.**
+**Last updated:** 2026-11-29 by claude-a
+**Phase:** 1 — implementation starting (T-001 next). Repo pushed to `onni-min/wherewemet` (private).
 
 ## Needs Onni
-- [ ] Work through [`docs/SETUP.md`](../SETUP.md): LinkedIn DMA app + export (start first, LinkedIn is slow), repo owner + push, Expo Go, app identifier.
-- [ ] Review `SPEC.md` §0 decisions D1–D11; accept or change them (and set the ADRs to `accepted`).
-- [ ] Answer Q1 (main test phone) and Q2 (min spec conventions) in SPEC §0.
-- [ ] Create the GitHub repo `onni-min/wherewemet` (private) and push this repo (see README "Push this repo").
-- [ ] Give each implementing session an agent id (`claude-a`, `claude-b`) in its first message.
-- [ ] T-002 spike: ~20 min with your phone and LinkedIn account (SPEC §9.2). Can happen in parallel with T-001…T-007.
+- [ ] Choose the app identifier (reverse-DNS, e.g. `fi.onni.wherewemet`) before T-021's first build. Until then `ios.bundleIdentifier` and `android.package` stay out of `app.json` (Expo Go doesn't need them). If T-021 comes up first, the agent stops at that step and does not invent one.
+- [ ] Accept the ADRs yourself (agents leave them `proposed`).
+- [ ] Answer Q1 (main test phone) and Q2 (min spec conventions) in SPEC §0. Agents use the stated assumptions meanwhile.
+- [ ] T-002 spike, in progress on your side (see T-002 `blocked_on`): retry the DMA snapshot call, wait for the Connections export email, do the QR decode and the link-opening test. The DMA token is never pasted into a session; agents write curl commands for you to run.
 
 ## In flight
 _(none)_
 
 ## Done
-_(none)_
+- Repo created and pushed (`onni-min/wherewemet`, private).
+- `docs/SETUP.md`: account and tooling setup. v1 needs no servers, no domain and no Apple Developer membership. The share sheet (T-021) is tested on Android with an APK only. Don't add infrastructure the spec doesn't ask for.
+
+## Verify against fixture (SPEC §9.2)
+T-002 fixtures don't exist yet. These tasks are built against the SPEC §4 assumptions and must be re-checked when `fixtures/` lands:
+- **T-003** LinkedIn payload parser (QR payload format, V1).
+- **T-006** CSV and DMA connection parsers (CSV date format, DMA field names, V2/V3).
+- **T-009** DMA client and sync (response shape, paging, V2).
 
 ## Assumptions in effect
-- SPEC §0 defaults D1–D11 apply until Onni changes them.
+- SPEC §0 defaults D1–D11 apply (confirmed by Onni 2026-11-29), including D9: merge straight to main once `npm run verify` is green. ADRs stay `proposed` until Onni accepts them.
+- Q1/Q2 open: both platforms must work, iOS tested first; this repo's layout is the convention.
 - Until T-002 fixtures exist: the QR payload is a plain `linkedin.com/in/<slug>` URL (maybe with a query string); DMA CONNECTIONS rows use CSV column names (SPEC §4.4.5).
+- Push with plain git over SSH (`git@github.com:onni-min/wherewemet.git`). The `gh` CLI on Onni's laptop is logged in as a different account, so don't use it for pushes.
 
 ## Known issues
-_(none)_
+- GitHub Actions minutes on this account are unconfirmed. If CI fails for billing reasons, don't debug it: note it here and rely on local `npm run verify`.
