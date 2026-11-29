@@ -1,15 +1,15 @@
 ---
 id: T-003
 title: Core: LinkedIn payload parser and name guess
-status: ready
+status: in_progress
 lane: a
 depends_on: [T-001]
 needs_human: false
 blocked_on: ""
 spec: "§4.2"
-owner: ""
-claimed_at: ""
-branch: ""
+owner: claude-a
+claimed_at: "2026-11-29T12:20:34Z"
+branch: t/T-003-linkedin-parser
 done_at: ""
 merged_commit: ""
 ---
