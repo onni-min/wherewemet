@@ -1,7 +1,7 @@
 ---
 id: T-006
 title: Core: CSV and DMA connection parsers
-status: in_progress
+status: done
 lane: a
 depends_on: [T-001, T-004]
 needs_human: false
@@ -10,8 +10,8 @@ spec: "§4.4.5, §4.5"
 owner: claude-a
 claimed_at: "2026-11-29T12:37:04Z"
 branch: t/T-006-import-parsers
-done_at: ""
-merged_commit: ""
+done_at: "2026-11-29T12:39:43Z"
+merged_commit: aeb4f1b
 ---
 # T-006 · Core: CSV and DMA connection parsers
 

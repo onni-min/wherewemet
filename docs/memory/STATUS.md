@@ -2,8 +2,8 @@
 
 > Snapshot of the project. Update at every handoff (PROTOCOL §5). Keep it short; details belong in task files and logs.
 
-**Last updated:** 2026-11-29 by claude-a
-**Phase:** 1 — scaffold done (T-001); feature tasks next. Repo pushed to `onni-min/wherewemet` (private).
+**Last updated:** 2026-11-29 by claude-a (end of first session)
+**Phase:** 1 — core + data foundations merged (T-001, T-003–T-006). UI lane (T-010) and the reconciler (T-007) are next. Repo pushed to `onni-min/wherewemet` (private).
 
 ## Needs Onni
 - [ ] Choose the app identifier (reverse-DNS, e.g. `fi.onni.wherewemet`) before T-021's first build. Until then `ios.bundleIdentifier` and `android.package` stay out of `app.json` (Expo Go doesn't need them). If T-021 comes up first, the agent stops at that step and does not invent one.
@@ -12,9 +12,12 @@
 - [ ] T-002 spike, in progress on your side (see T-002 `blocked_on`): retry the DMA snapshot call, wait for the Connections export email, do the QR decode and the link-opening test. The DMA token is never pasted into a session; agents write curl commands for you to run.
 
 ## In flight
-_(none)_
+_(none: every task claude-a claimed is done and merged)_
+
+Next claimable: **T-007** reconciler, **T-008** platform wrappers, **T-019**, **T-020** (lane a); **T-010** app shell (lane b). If a second session starts, it can take T-010 now.
 
 ## Done
+- **T-006** CSV + DMA connection parsers (aeb4f1b). DMA shape is the §4.4.5 assumption.
 - **T-005** data layer (0d0af36): Db adapter (better-sqlite3 + expo-sqlite), migration 0001, repositories, change bus. `db.expo.ts` only runs on a phone, so it is untested until T-010 wires the app.
 - **T-004** text/dates/events helpers (5f2ce82). `npm test` runs the node tests twice, under UTC and Europe/Helsinki.
 - **T-003** LinkedIn payload parser (661d19e). Uses its own strict URL splitter instead of `new URL()`, because RN's `URL` is not WHATWG (see T-003 Notes). This differs from the task's AC wording; the behaviour matches SPEC §4.2.
@@ -25,7 +28,8 @@ _(none)_
 ## Verify against fixture (SPEC §9.2)
 T-002 fixtures don't exist yet. These tasks are built against the SPEC §4 assumptions and must be re-checked when `fixtures/` lands:
 - **T-003** LinkedIn payload parser (QR payload format, V1). A fixture test already exists and skips until `fixtures/qr-payload.txt` lands.
-- **T-006** CSV and DMA connection parsers (CSV date format, DMA field names, V2/V3).
+- **T-006** CSV and DMA connection parsers (CSV date format, DMA field names, V2/V3). Fixture tests exist and skip until the files land. DMA mapping lives in `src/core/import/dma.ts` + `common.ts`.
+- **T-004** `parseConnectedOn` date formats (V3).
 - **T-009** DMA client and sync (response shape, paging, V2).
 
 ## Assumptions in effect
