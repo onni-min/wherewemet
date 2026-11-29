@@ -1,7 +1,7 @@
 ---
 id: T-004
 title: Core: normalization, dates and event rules
-status: in_progress
+status: done
 lane: a
 depends_on: [T-001]
 needs_human: false
@@ -10,8 +10,8 @@ spec: "§3.2, §3.5, §3.9, §4.7"
 owner: claude-a
 claimed_at: "2026-11-29T12:25:09Z"
 branch: t/T-004-dates-text-events
-done_at: ""
-merged_commit: ""
+done_at: "2026-11-29T12:28:59Z"
+merged_commit: 5f2ce82
 ---
 # T-004 · Core: normalization, dates and event rules
 

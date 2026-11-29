@@ -15,6 +15,7 @@
 _(none)_
 
 ## Done
+- **T-004** text/dates/events helpers (5f2ce82). `npm test` runs the node tests twice, under UTC and Europe/Helsinki.
 - **T-003** LinkedIn payload parser (661d19e). Uses its own strict URL splitter instead of `new URL()`, because RN's `URL` is not WHATWG (see T-003 Notes). This differs from the task's AC wording; the behaviour matches SPEC §4.2.
 - **T-001** scaffold (a58f685): Expo SDK 58, RN 0.88.1, Node 22. `npm run verify` / `npm run smoke` work. Run it: `npm install && npx expo start`, scan with Expo Go.
 - Repo created and pushed (`onni-min/wherewemet`, private).
@@ -33,4 +34,4 @@ T-002 fixtures don't exist yet. These tasks are built against the SPEC §4 assum
 - Push with plain git over SSH (`git@github.com:onni-min/wherewemet.git`). The `gh` CLI on Onni's laptop is logged in as a different account, so don't use it for pushes.
 
 ## Known issues
-- GitHub Actions minutes on this account are unconfirmed. If CI fails for billing reasons, don't debug it: note it here and rely on local `npm run verify`.
+- _(none)_. CI on GitHub Actions works (first green run 2026-11-29, about 1.5 min). If it ever fails for billing reasons, don't debug it: note it here and rely on local `npm run verify`.
