@@ -15,13 +15,14 @@
 _(none)_
 
 ## Done
+- **T-003** LinkedIn payload parser (661d19e). Uses its own strict URL splitter instead of `new URL()`, because RN's `URL` is not WHATWG (see T-003 Notes). This differs from the task's AC wording; the behaviour matches SPEC §4.2.
 - **T-001** scaffold (a58f685): Expo SDK 58, RN 0.88.1, Node 22. `npm run verify` / `npm run smoke` work. Run it: `npm install && npx expo start`, scan with Expo Go.
 - Repo created and pushed (`onni-min/wherewemet`, private).
 - `docs/SETUP.md`: account and tooling setup. v1 needs no servers, no domain and no Apple Developer membership. The share sheet (T-021) is tested on Android with an APK only. Don't add infrastructure the spec doesn't ask for.
 
 ## Verify against fixture (SPEC §9.2)
 T-002 fixtures don't exist yet. These tasks are built against the SPEC §4 assumptions and must be re-checked when `fixtures/` lands:
-- **T-003** LinkedIn payload parser (QR payload format, V1).
+- **T-003** LinkedIn payload parser (QR payload format, V1). A fixture test already exists and skips until `fixtures/qr-payload.txt` lands.
 - **T-006** CSV and DMA connection parsers (CSV date format, DMA field names, V2/V3).
 - **T-009** DMA client and sync (response shape, paging, V2).
 
