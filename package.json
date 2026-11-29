@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings 0 && prettier --check .",
     "format": "prettier --write .",
-    "test": "jest --coverage",
+    "test": "TZ=UTC jest --coverage && TZ=Europe/Helsinki jest --selectProjects node",
     "verify": "npm run typecheck && npm run lint && npm run test",
     "smoke": "expo export --platform ios --platform android --output-dir /tmp/smoke"
   },

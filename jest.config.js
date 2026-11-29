@@ -8,6 +8,9 @@ module.exports = {
   coverageThreshold: {
     './src/core/': { lines: 90 },
     './src/core/linkedin/': { lines: 95 },
+    './src/core/text.ts': { lines: 100 },
+    './src/core/dates.ts': { lines: 100 },
+    './src/core/events.ts': { lines: 100 },
   },
   coverageReporters: ['text-summary'],
   projects: [
