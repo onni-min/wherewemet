@@ -15,6 +15,7 @@
 _(none)_
 
 ## Done
+- **T-005** data layer (0d0af36): Db adapter (better-sqlite3 + expo-sqlite), migration 0001, repositories, change bus. `db.expo.ts` only runs on a phone, so it is untested until T-010 wires the app.
 - **T-004** text/dates/events helpers (5f2ce82). `npm test` runs the node tests twice, under UTC and Europe/Helsinki.
 - **T-003** LinkedIn payload parser (661d19e). Uses its own strict URL splitter instead of `new URL()`, because RN's `URL` is not WHATWG (see T-003 Notes). This differs from the task's AC wording; the behaviour matches SPEC §4.2.
 - **T-001** scaffold (a58f685): Expo SDK 58, RN 0.88.1, Node 22. `npm run verify` / `npm run smoke` work. Run it: `npm install && npx expo start`, scan with Expo Go.
