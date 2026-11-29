@@ -16,6 +16,8 @@ Expo (latest stable SDK at T-001; record the exact version below), React Native,
 - − Slightly heavier than a native Swift app.
 
 ## Recorded at scaffold (T-001)
-- Expo SDK: _fill in_
-- React Native: _fill in_
-- Node: _fill in_
+- Expo SDK: 58 (`expo` ~58.1.0, `expo-router` ~58.0.33), scaffolded 2026-11-29 with `create-expo-app@latest --template default`
+- React Native: 0.88.1 (React 19.3.0, TypeScript ~6.0.3)
+- Node: 22 LTS (`.nvmrc`; v22.22.2 locally), npm 9
+- Routes live in root `app/` per SPEC §5.5. The SDK 58 template defaults to `src/app/`; we moved them because `src/` holds the layers (§5.2).
+- Template demo screens, components and demo-only packages (`@expo/ui`, `expo-glass-effect`, `expo-symbols`, `expo-image`, `expo-device`, `expo-font`) were dropped. Feature tasks add their own packages.

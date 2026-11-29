@@ -1,0 +1,10 @@
+# Docs and fixtures are hand-written; don't reformat them.
+*.md
+docs/
+fixtures/
+package-lock.json
+node_modules/
+.expo/
+dist/
+coverage/
+assets/

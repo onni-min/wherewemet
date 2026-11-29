@@ -6,3 +6,18 @@ web-build/
 .env*
 !.env.example
 .DS_Store
+/tmp
+expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+coverage/
+# generated native folders (EAS builds create them)
+/ios
+/android
+# signing material
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
