@@ -39,4 +39,4 @@ src/core/import/**
 Next step: Claim this task and read the spec sections above.
 
 ## Notes
-<!-- assumptions, half-done things, links to logs -->
+- (claude-a, T-005) `src/core/import/types.ts` already exists with `ImportSource` and `ImportedConnectionInput` per the first AC; `src/data/imports.repo.ts` uses it. Tick that AC after checking it.
